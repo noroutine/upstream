@@ -927,7 +927,7 @@ FROM prefecthq/prefect:3.9.5-python3.14
 # prefecthq/prefect
 
 # prefecthq/prometheus-prefect-exporter
-FROM prefecthq/prometheus-prefect-exporter:5.0.0
+FROM prefecthq/prometheus-prefect-exporter:5.1.0
 # prefecthq/prometheus-prefect-exporter
 
 # starrocks/allin1-ubuntu
