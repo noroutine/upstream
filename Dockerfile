@@ -167,7 +167,7 @@ FROM mongo:9.0.2-noble
 # mongo
 
 # percona/mongodb_exporter
-FROM percona/mongodb_exporter:0.54.0
+FROM percona/mongodb_exporter:0.55.0
 # percona/mongodb_exporter
 
 # dpage/pgadmin4
