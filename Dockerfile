@@ -31,7 +31,7 @@ FROM golang:1.27.4-trixie
 # golang
 
 # traefik
-FROM traefik:v3.7.19
+FROM traefik:v3.8.0
 # traefik
 
 # sonatype/nexus3
