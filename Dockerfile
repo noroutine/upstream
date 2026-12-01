@@ -891,7 +891,7 @@ FROM scylladb/scylla:2026.3.6
 # scylladb/scylla
 
 # scylladb/scylla-manager
-FROM scylladb/scylla-manager:3.13.1
+FROM scylladb/scylla-manager:3.14.0
 # scylladb/scylla-manager
 
 # scylladb/scylla-operator
