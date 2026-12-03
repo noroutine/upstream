@@ -71,7 +71,7 @@ FROM pgsty/silo:RELEASE.2026-09-16T00-00-00Z
 # pgsty/silo
 
 # ghcr.io/berriai/litellm
-FROM ghcr.io/berriai/litellm:1.111.0
+FROM ghcr.io/berriai/litellm:1.112.1
 # ghcr.io/berriai/litellm
 
 # vllm/vllm-openai
