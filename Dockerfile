@@ -899,7 +899,7 @@ FROM scylladb/scylla-operator:1.23.0
 # scylladb/scylla-operator
 
 # clickhouse
-FROM clickhouse:26.10
+FROM clickhouse:26.11
 # clickhouse
 
 # altinity/clickhouse-operator
