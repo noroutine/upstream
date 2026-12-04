@@ -887,7 +887,7 @@ FROM tchiotludo/akhq:0.29.0
 # tchiotludo/akhq
 
 # scylladb/scylla
-FROM scylladb/scylla:2026.3.6
+FROM scylladb/scylla:2026.4.0
 # scylladb/scylla
 
 # scylladb/scylla-manager
