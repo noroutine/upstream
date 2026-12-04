@@ -51,7 +51,7 @@ FROM quay.io/keycloak/keycloak:26.8.2-3
 # quay.io/keycloak/keycloak
 
 # postgres
-FROM postgres:18.7-trixie
+FROM postgres:19.0-trixie
 # postgres
 
 # prometheuscommunity/postgres-exporter
