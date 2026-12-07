@@ -851,7 +851,7 @@ FROM confluentinc/confluent-operator:0.2038.1
 # confluentinc/confluent-operator
 
 # confluentinc/cp-enterprise-control-center-next-gen
-FROM confluentinc/cp-enterprise-control-center-next-gen:2.7.0
+FROM confluentinc/cp-enterprise-control-center-next-gen:2.7.1
 # confluentinc/cp-enterprise-control-center-next-gen
 
 # confluentinc/cp-enterprise-replicator
