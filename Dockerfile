@@ -251,7 +251,7 @@ FROM haproxytech/kubernetes-ingress:3.4.1
 # haproxytech/kubernetes-ingress
 
 # aquasec/trivy
-FROM aquasec/trivy:0.76.2
+FROM aquasec/trivy:0.77.0
 # aquasec/trivy
 
 # ghcr.io/external-secrets/external-secrets
