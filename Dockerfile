@@ -147,7 +147,7 @@ FROM docker.elastic.co/elasticsearch/elasticsearch:9.5.7
 # docker.elastic.co/elasticsearch/elasticsearch
 
 # docker.elastic.co/logstash/logstash
-FROM docker.elastic.co/logstash/logstash:9.5.7
+FROM docker.elastic.co/logstash/logstash:9.6.0
 # docker.elastic.co/logstash/logstash
 
 # docker.elastic.co/kibana/kibana
