@@ -415,7 +415,7 @@ FROM netboxcommunity/netbox:v4.7.5
 # netboxcommunity/netbox
 
 # postgrest/postgrest
-FROM postgrest/postgrest:v16.6
+FROM postgrest/postgrest:v16.7
 # postgrest/postgrest
 
 # quay.io/cephcsi/cephcsi
