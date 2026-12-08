@@ -11,7 +11,7 @@ FROM ubuntu:noble-20261110
 # ubuntu
 
 # alpine
-FROM alpine:3.24.4
+FROM alpine:3.25.0
 # alpine
 
 # busybox
