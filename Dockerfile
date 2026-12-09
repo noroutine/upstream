@@ -939,7 +939,7 @@ FROM starrocks/fe-ubuntu:4.1.8
 # starrocks/fe-ubuntu
 
 # starrocks/be-ubuntu
-FROM starrocks/be-ubuntu:4.1.8
+FROM starrocks/be-ubuntu:4.2.0
 # starrocks/be-ubuntu
 
 # rclone/rclone
