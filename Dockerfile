@@ -127,7 +127,7 @@ FROM quay.io/prometheus-operator/prometheus-config-reloader:v0.95.2
 # quay.io/prometheus-operator/prometheus-config-reloader
 
 # registry.k8s.io/kube-state-metrics/kube-state-metrics
-FROM registry.k8s.io/kube-state-metrics/kube-state-metrics:v2.20.0
+FROM registry.k8s.io/kube-state-metrics/kube-state-metrics:v2.21.0
 # registry.k8s.io/kube-state-metrics/kube-state-metrics
 
 # registry.k8s.io/metrics-server/metrics-server
