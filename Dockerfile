@@ -319,7 +319,7 @@ FROM valkey/valkey:9.2.0
 # valkey/valkey
 
 # redis
-FROM redis:8.10.3
+FROM redis:8.12.1
 # redis
 
 # oliver006/redis_exporter
