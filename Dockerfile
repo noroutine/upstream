@@ -743,7 +743,7 @@ FROM calico/csi:v3.32.4
 # calico/csi
 
 # istio/pilot
-FROM istio/pilot:1.32.0
+FROM istio/pilot:1.32.1
 # istio/pilot
 
 # istio/proxyv2
