@@ -747,7 +747,7 @@ FROM istio/pilot:1.32.0
 # istio/pilot
 
 # istio/proxyv2
-FROM istio/proxyv2:1.32.0
+FROM istio/proxyv2:1.32.1
 # istio/proxyv2
 
 # istio/ztunnel
