@@ -35,7 +35,7 @@ FROM traefik:v3.7.19
 # traefik
 
 # sonatype/nexus3
-FROM sonatype/nexus3:3.98.3
+FROM sonatype/nexus3:3.99.1
 # sonatype/nexus3
 
 # squidfunk/mkdocs-material
