@@ -247,7 +247,7 @@ FROM haproxytech/haproxy-alpine:3.4.8
 # haproxytech/haproxy-alpine
 
 # haproxytech/kubernetes-ingress
-FROM haproxytech/kubernetes-ingress:3.4.1
+FROM haproxytech/kubernetes-ingress:3.4.2
 # haproxytech/kubernetes-ingress
 
 # aquasec/trivy
