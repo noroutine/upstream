@@ -539,7 +539,7 @@ FROM registry.k8s.io/kube-scheduler:v1.37.3
 # registry.k8s.io/kube-scheduler
 
 # registry.k8s.io/kube-controller-manager
-FROM registry.k8s.io/kube-controller-manager:v1.37.3
+FROM registry.k8s.io/kube-controller-manager:v1.37.4
 # registry.k8s.io/kube-controller-manager
 
 # registry.k8s.io/kube-apiserver
@@ -555,7 +555,7 @@ FROM registry.k8s.io/kube-scheduler:v1.37.2
 # registry.k8s.io/kube-scheduler
 
 # registry.k8s.io/kube-controller-manager
-FROM registry.k8s.io/kube-controller-manager:v1.37.2
+FROM registry.k8s.io/kube-controller-manager:v1.37.4
 # registry.k8s.io/kube-controller-manager
 
 # registry.k8s.io/kube-apiserver
@@ -571,7 +571,7 @@ FROM registry.k8s.io/kube-scheduler:v1.36.7
 # registry.k8s.io/kube-scheduler
 
 # registry.k8s.io/kube-controller-manager
-FROM registry.k8s.io/kube-controller-manager:v1.36.7
+FROM registry.k8s.io/kube-controller-manager:v1.37.4
 # registry.k8s.io/kube-controller-manager
 
 # registry.k8s.io/kube-apiserver
@@ -587,7 +587,7 @@ FROM registry.k8s.io/kube-scheduler:v1.36.6
 # registry.k8s.io/kube-scheduler
 
 # registry.k8s.io/kube-controller-manager
-FROM registry.k8s.io/kube-controller-manager:v1.36.6
+FROM registry.k8s.io/kube-controller-manager:v1.37.4
 # registry.k8s.io/kube-controller-manager
 
 # registry.k8s.io/kube-apiserver
@@ -603,7 +603,7 @@ FROM registry.k8s.io/kube-scheduler:v1.35.11
 # registry.k8s.io/kube-scheduler
 
 # registry.k8s.io/kube-controller-manager
-FROM registry.k8s.io/kube-controller-manager:v1.35.11
+FROM registry.k8s.io/kube-controller-manager:v1.37.4
 # registry.k8s.io/kube-controller-manager
 
 # registry.k8s.io/kube-apiserver
@@ -619,7 +619,7 @@ FROM registry.k8s.io/kube-scheduler:v1.35.10
 # registry.k8s.io/kube-scheduler
 
 # registry.k8s.io/kube-controller-manager
-FROM registry.k8s.io/kube-controller-manager:v1.35.10
+FROM registry.k8s.io/kube-controller-manager:v1.37.4
 # registry.k8s.io/kube-controller-manager
 
 # registry.k8s.io/kube-apiserver
@@ -635,7 +635,7 @@ FROM registry.k8s.io/kube-scheduler:v1.34.12
 # registry.k8s.io/kube-scheduler
 
 # registry.k8s.io/kube-controller-manager
-FROM registry.k8s.io/kube-controller-manager:v1.34.12
+FROM registry.k8s.io/kube-controller-manager:v1.37.4
 # registry.k8s.io/kube-controller-manager
 
 # registry.k8s.io/kube-apiserver
@@ -651,7 +651,7 @@ FROM registry.k8s.io/kube-scheduler:v1.34.11
 # registry.k8s.io/kube-scheduler
 
 # registry.k8s.io/kube-controller-manager
-FROM registry.k8s.io/kube-controller-manager:v1.34.11
+FROM registry.k8s.io/kube-controller-manager:v1.37.4
 # registry.k8s.io/kube-controller-manager
 
 # registry.k8s.io/kube-apiserver
@@ -667,7 +667,7 @@ FROM registry.k8s.io/kube-scheduler:v1.33.13
 # registry.k8s.io/kube-scheduler
 
 # registry.k8s.io/kube-controller-manager
-FROM registry.k8s.io/kube-controller-manager:v1.33.13
+FROM registry.k8s.io/kube-controller-manager:v1.37.4
 # registry.k8s.io/kube-controller-manager
 
 # registry.k8s.io/kube-apiserver
@@ -683,7 +683,7 @@ FROM registry.k8s.io/kube-scheduler:v1.33.12
 # registry.k8s.io/kube-scheduler
 
 # registry.k8s.io/kube-controller-manager
-FROM registry.k8s.io/kube-controller-manager:v1.33.12
+FROM registry.k8s.io/kube-controller-manager:v1.37.4
 # registry.k8s.io/kube-controller-manager
 
 # rancher/kubectl
