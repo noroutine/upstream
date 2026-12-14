@@ -19,7 +19,7 @@ FROM busybox:1.38.0
 # busybox
 
 # node
-FROM node:26.13.1-trixie
+FROM node:26.15.0-trixie
 # node
 
 # python
