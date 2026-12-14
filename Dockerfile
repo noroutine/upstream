@@ -375,7 +375,7 @@ FROM elastic/eck-operator:3.5.0
 # elastic/eck-operator
 
 # syncthing/syncthing
-FROM syncthing/syncthing:2.1.7
+FROM syncthing/syncthing:2.2.0
 # syncthing/syncthing
 
 # syncthing/discosrv
