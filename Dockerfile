@@ -379,7 +379,7 @@ FROM syncthing/syncthing:2.1.7
 # syncthing/syncthing
 
 # syncthing/discosrv
-FROM syncthing/discosrv:2.1.7
+FROM syncthing/discosrv:2.2.0
 # syncthing/discosrv
 
 # syncthing/relaysrv
