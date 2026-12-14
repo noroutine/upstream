@@ -215,7 +215,7 @@ FROM nextcloud:35.0.3-apache
 # nextcloud
 
 # docker
-FROM docker:29.10.1-dind
+FROM docker:29.10.2-dind
 # docker
 
 # registry
