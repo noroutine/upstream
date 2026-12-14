@@ -903,7 +903,7 @@ FROM clickhouse:26.10
 # clickhouse
 
 # altinity/clickhouse-operator
-FROM altinity/clickhouse-operator:0.28.0
+FROM altinity/clickhouse-operator:0.28.1
 # altinity/clickhouse-operator
 
 # rabbitmq
