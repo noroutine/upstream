@@ -95,7 +95,7 @@ FROM quay.io/coreos/etcd:v3.7.4
 # quay.io/coreos/etcd
 
 # quay.io/prometheus/prometheus
-FROM quay.io/prometheus/prometheus:v3.16.0
+FROM quay.io/prometheus/prometheus:v3.17.0
 # quay.io/prometheus/prometheus
 
 # quay.io/prometheus/alertmanager
