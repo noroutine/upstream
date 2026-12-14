@@ -383,7 +383,7 @@ FROM syncthing/discosrv:2.1.7
 # syncthing/discosrv
 
 # syncthing/relaysrv
-FROM syncthing/relaysrv:2.1.7
+FROM syncthing/relaysrv:2.2.0
 # syncthing/relaysrv
 
 # jellyfin/jellyfin
