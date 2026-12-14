@@ -399,7 +399,7 @@ FROM haveagitgat/tdarr_node:3.08.00
 # haveagitgat/tdarr_node
 
 # curlimages/curl
-FROM curlimages/curl:8.23.0
+FROM curlimages/curl:8.24.0
 # curlimages/curl
 
 # restic/restic
