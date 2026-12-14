@@ -211,7 +211,7 @@ FROM klutchell/unbound:v1.26.2
 # klutchell/unbound
 
 # nextcloud
-FROM nextcloud:35.0.3-apache
+FROM nextcloud:35.0.4-apache
 # nextcloud
 
 # docker
