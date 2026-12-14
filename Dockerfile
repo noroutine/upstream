@@ -943,7 +943,7 @@ FROM starrocks/be-ubuntu:4.1.8
 # starrocks/be-ubuntu
 
 # rclone/rclone
-FROM rclone/rclone:1.76.0
+FROM rclone/rclone:1.76.1
 # rclone/rclone
 
 # apache/hive
