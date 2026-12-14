@@ -135,7 +135,7 @@ FROM registry.k8s.io/metrics-server/metrics-server:v0.9.1
 # registry.k8s.io/metrics-server/metrics-server
 
 # grafana/grafana
-FROM grafana/grafana:13.3
+FROM grafana/grafana:13.4
 # grafana/grafana
 
 # ghcr.io/prymitive/karma
