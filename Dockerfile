@@ -171,7 +171,7 @@ FROM percona/mongodb_exporter:0.54.0
 # percona/mongodb_exporter
 
 # dpage/pgadmin4
-FROM dpage/pgadmin4:9.19
+FROM dpage/pgadmin4:9.20
 # dpage/pgadmin4
 
 # mccutchen/go-httpbin
