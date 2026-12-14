@@ -207,7 +207,7 @@ FROM pihole/pihole:2026.11.0
 # pihole/pihole
 
 # klutchell/unbound
-FROM klutchell/unbound:v1.26.2
+FROM klutchell/unbound:v1.26.3
 # klutchell/unbound
 
 # nextcloud
