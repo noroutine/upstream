@@ -23,7 +23,7 @@ FROM node:26.13.1-trixie
 # node
 
 # python
-FROM python:3.15.2-trixie
+FROM python:3.15.3-trixie
 # python
 
 # golang
