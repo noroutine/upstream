@@ -455,7 +455,7 @@ FROM axllent/mailpit:v1.34.0
 # axllent/mailpit
 
 # fatedier/frps
-FROM fatedier/frps:v0.72.0
+FROM fatedier/frps:v0.72.1
 # fatedier/frps
 
 # fatedier/frpc
