@@ -83,15 +83,15 @@ FROM nvcr.io/nvidia/vllm:26.11-py3
 # nvcr.io/nvidia/vllm
 
 # quay.io/coreos/etcd
-FROM quay.io/coreos/etcd:v3.5.36
+FROM quay.io/coreos/etcd:v3.7.5
 # quay.io/coreos/etcd
 
 # quay.io/coreos/etcd
-FROM quay.io/coreos/etcd:v3.6.17
+FROM quay.io/coreos/etcd:v3.7.5
 # quay.io/coreos/etcd
 
 # quay.io/coreos/etcd
-FROM quay.io/coreos/etcd:v3.7.4
+FROM quay.io/coreos/etcd:v3.7.5
 # quay.io/coreos/etcd
 
 # quay.io/prometheus/prometheus
