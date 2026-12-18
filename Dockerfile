@@ -311,7 +311,7 @@ FROM ghcr.io/akuity/kargo:v1.12.7
 # ghcr.io/akuity/kargo
 
 # temporalio/server
-FROM temporalio/server:1.32.2
+FROM temporalio/server:1.32.3
 # temporalio/server
 
 # valkey/valkey
